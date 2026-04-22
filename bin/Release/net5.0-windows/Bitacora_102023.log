@@ -1,0 +1,12 @@
+31/10/2023 03:43:52 No fué posible serializar el siguiente registro: { |   "MATERIAL": "CANALDIST", |   "POS": null, |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 03:43:52 Debido al siguiente error: Could not convert string to integer: CANALDIST. Path 'MATERIAL', line 2, position 25.
+31/10/2023 03:43:52 No fué posible serializar el siguiente registro: { |   "MATERIAL": "BE1020107", |   "POS": "7.50E+12", |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 03:43:52 Debido al siguiente error: Could not convert string to integer: BE1020107. Path 'MATERIAL', line 2, position 25.
+31/10/2023 03:43:52 No fué posible serializar el siguiente registro: { |   "MATERIAL": "5525270757", |   "POS": "VI1070022", |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 03:43:52 Debido al siguiente error: Could not convert string to integer: 5525270757. Path 'MATERIAL', line 2, position 26.
+31/10/2023 04:48:38 No fué posible serializar el siguiente registro: { |   "MATERIAL": "CANALDIST", |   "POS": null, |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 04:48:38 Debido al siguiente error: Could not convert string to integer: CANALDIST. Path 'MATERIAL', line 2, position 25.
+31/10/2023 04:48:38 No fué posible serializar el siguiente registro: { |   "MATERIAL": "BE1020107", |   "POS": "7.50E+12", |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 04:48:38 Debido al siguiente error: Could not convert string to integer: BE1020107. Path 'MATERIAL', line 2, position 25.
+31/10/2023 04:48:38 No fué posible serializar el siguiente registro: { |   "MATERIAL": "5525270757", |   "POS": "VI1070022", |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 04:48:38 Debido al siguiente error: Could not convert string to integer: 5525270757. Path 'MATERIAL', line 2, position 26.

@@ -1,0 +1,93 @@
+31/10/2023 03:46:51 No fué posible serializar el siguiente registro: { |   "MATERIAL": "CANALDIST", |   "POS": null, |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 03:46:51 Debido al siguiente error: Could not convert string to integer: CANALDIST. Path 'MATERIAL', line 2, position 25.
+31/10/2023 03:46:51 No fué posible serializar el siguiente registro: { |   "MATERIAL": "BE1020107", |   "POS": "7.50E+12", |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 03:46:51 Debido al siguiente error: Could not convert string to integer: BE1020107. Path 'MATERIAL', line 2, position 25.
+31/10/2023 03:46:51 No fué posible serializar el siguiente registro: { |   "MATERIAL": "5525270757", |   "POS": "VI1070022", |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 03:46:51 Debido al siguiente error: Could not convert string to integer: 5525270757. Path 'MATERIAL', line 2, position 26.
+31/10/2023 04:56:48 No fué posible serializar el siguiente registro: { |   "MATERIAL": "CANALDIST", |   "POS": null, |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 04:56:48 Debido al siguiente error: Could not convert string to integer: CANALDIST. Path 'MATERIAL', line 2, position 25.
+31/10/2023 04:56:48 No fué posible serializar el siguiente registro: { |   "MATERIAL": "BE1020107", |   "POS": "7.50E+12", |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 04:56:48 Debido al siguiente error: Could not convert string to integer: BE1020107. Path 'MATERIAL', line 2, position 25.
+31/10/2023 04:56:48 No fué posible serializar el siguiente registro: { |   "MATERIAL": "5525270757", |   "POS": "VI1070022", |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 04:56:48 Debido al siguiente error: Could not convert string to integer: 5525270757. Path 'MATERIAL', line 2, position 26.
+31/10/2023 04:58:27 El registro para el material 32341 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:27 El registro para el material 32342 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:27 El registro para el material 32343 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:27 El registro para el material 33016 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:27 El registro para el material 33017 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:27 El registro para el material 33018 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:27 El registro para el material 33019 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:27 El registro para el material 33020 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:27 El registro para el material 33021 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:27 El registro para el material 32686 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:27 El registro para el material 33963 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:27 El registro para el material 33964 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:27 No fué posible serializar el siguiente registro: { |   "MATERIAL": "CANALDIST", |   "POS": null, |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 04:58:27 Debido al siguiente error: Could not convert string to integer: CANALDIST. Path 'MATERIAL', line 2, position 25.
+31/10/2023 04:58:28 El registro para el material 31420 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31421 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32082 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31376 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31462 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32151 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32152 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32524 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32526 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32528 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32529 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31646 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31647 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31982 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32054 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32055 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32268 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32269 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32359 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32634 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32642 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32281 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32283 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32284 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32286 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 33364 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 No fué posible serializar el siguiente registro: { |   "MATERIAL": "BE1020107", |   "POS": "7.50E+12", |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 04:58:28 Debido al siguiente error: Could not convert string to integer: BE1020107. Path 'MATERIAL', line 2, position 25.
+31/10/2023 04:58:28 El registro para el material 32538 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31024 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31087 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31308 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31458 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31764 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31765 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31766 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31767 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 31768 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32080 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32181 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32182 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32356 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32534 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32607 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32609 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32627 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32669 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:28 El registro para el material 32670 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:29 El registro para el material 29092 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:29 El registro para el material 29093 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:29 El registro para el material 30840 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:29 El registro para el material 31064 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:30 El registro para el material 5752504 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:33 El registro para el material 20954 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:33 El registro para el material 20955 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:33 El registro para el material 20956 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:33 El registro para el material 31211 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:33 El registro para el material 31212 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:34 El registro para el material 31366 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:34 El registro para el material 32511 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:34 El registro para el material 32512 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:34 El registro para el material 32513 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:34 El registro para el material 32514 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:34 El registro para el material 32638 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:34 El registro para el material 32650 no se procesará debido a que no contiene URL.
+31/10/2023 04:58:34 No fué posible serializar el siguiente registro: { |   "MATERIAL": "5525270757", |   "POS": "VI1070022", |   "TIPO": "1", |   "URL": "https://appcirclek.com.mx/mercacck/imgProductos/SinImagen.jpg" | }
+31/10/2023 04:58:34 Debido al siguiente error: Could not convert string to integer: 5525270757. Path 'MATERIAL', line 2, position 26.

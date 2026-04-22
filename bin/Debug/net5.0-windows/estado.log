@@ -1,0 +1,36 @@
+14/03/2022 09:28:39 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC2", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_53fbdc6c99e69aa4e49d86c3deb25896.jpg" | }
+14/03/2022 09:28:39 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC3", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_73d84c0a3eb7ce56e1d6b5f92b95523f.jpg" | }
+14/03/2022 09:34:37 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC2", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_53fbdc6c99e69aa4e49d86c3deb25896.jpg" | }
+14/03/2022 09:34:37 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC3", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_73d84c0a3eb7ce56e1d6b5f92b95523f.jpg" | }
+14/03/2022 09:36:16 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC2", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_53fbdc6c99e69aa4e49d86c3deb25896.jpg" | }
+14/03/2022 09:36:16 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC3", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_73d84c0a3eb7ce56e1d6b5f92b95523f.jpg" | }
+14/03/2022 09:41:45 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC2", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_53fbdc6c99e69aa4e49d86c3deb25896.jpg" | }
+14/03/2022 09:41:45 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC3", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_73d84c0a3eb7ce56e1d6b5f92b95523f.jpg" | }
+02/06/2022 12:52:13 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC2", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_53fbdc6c99e69aa4e49d86c3deb25896.jpg" | }
+02/06/2022 12:52:13 Debido al siguiente error: Could not convert string to integer: PROMOPAC2. Path 'MATERIAL', line 2, position 25.
+02/06/2022 12:52:13 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC3", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_73d84c0a3eb7ce56e1d6b5f92b95523f.jpg" | }
+02/06/2022 12:52:13 Debido al siguiente error: Could not convert string to integer: PROMOPAC3. Path 'MATERIAL', line 2, position 25.
+02/06/2022 12:58:00 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC2", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_53fbdc6c99e69aa4e49d86c3deb25896.jpg" | }
+02/06/2022 12:58:00 Debido al siguiente error: Could not convert string to integer: PROMOPAC2. Path 'MATERIAL', line 2, position 25.
+02/06/2022 12:58:00 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC3", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_73d84c0a3eb7ce56e1d6b5f92b95523f.jpg" | }
+02/06/2022 12:58:00 Debido al siguiente error: Could not convert string to integer: PROMOPAC3. Path 'MATERIAL', line 2, position 25.
+02/06/2022 12:59:39 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC2", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_53fbdc6c99e69aa4e49d86c3deb25896.jpg" | }
+02/06/2022 12:59:39 Debido al siguiente error: Could not convert string to integer: PROMOPAC2. Path 'MATERIAL', line 2, position 25.
+02/06/2022 12:59:39 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC3", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_73d84c0a3eb7ce56e1d6b5f92b95523f.jpg" | }
+02/06/2022 12:59:39 Debido al siguiente error: Could not convert string to integer: PROMOPAC3. Path 'MATERIAL', line 2, position 25.
+02/06/2022 01:06:11 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC2", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_53fbdc6c99e69aa4e49d86c3deb25896.jpg" | }
+02/06/2022 01:06:11 Debido al siguiente error: Could not convert string to integer: PROMOPAC2. Path 'MATERIAL', line 2, position 25.
+02/06/2022 01:06:11 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC3", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_73d84c0a3eb7ce56e1d6b5f92b95523f.jpg" | }
+02/06/2022 01:06:11 Debido al siguiente error: Could not convert string to integer: PROMOPAC3. Path 'MATERIAL', line 2, position 25.
+02/06/2022 01:16:19 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC2", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_53fbdc6c99e69aa4e49d86c3deb25896.jpg" | }
+02/06/2022 01:16:19 Debido al siguiente error: Could not convert string to integer: PROMOPAC2. Path 'MATERIAL', line 2, position 25.
+02/06/2022 01:16:19 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC3", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_73d84c0a3eb7ce56e1d6b5f92b95523f.jpg" | }
+02/06/2022 01:16:19 Debido al siguiente error: Could not convert string to integer: PROMOPAC3. Path 'MATERIAL', line 2, position 25.
+02/06/2022 01:17:22 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC2", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_53fbdc6c99e69aa4e49d86c3deb25896.jpg" | }
+02/06/2022 01:17:22 Debido al siguiente error: Could not convert string to integer: PROMOPAC2. Path 'MATERIAL', line 2, position 25.
+02/06/2022 01:17:22 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC3", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_73d84c0a3eb7ce56e1d6b5f92b95523f.jpg" | }
+02/06/2022 01:17:22 Debido al siguiente error: Could not convert string to integer: PROMOPAC3. Path 'MATERIAL', line 2, position 25.
+02/06/2022 01:27:44 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC2", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_53fbdc6c99e69aa4e49d86c3deb25896.jpg" | }
+02/06/2022 01:27:44 Debido al siguiente error: Could not convert string to integer: PROMOPAC2. Path 'MATERIAL', line 2, position 25.
+02/06/2022 01:27:44 No fué posible serializar el siguiente registro: { |   "MATERIAL": "PROMOPAC3", |   "URL": "https://www.circlek.com.mx/mercacck/imgProductos/2019-12-27_73d84c0a3eb7ce56e1d6b5f92b95523f.jpg" | }
+02/06/2022 01:27:44 Debido al siguiente error: Could not convert string to integer: PROMOPAC3. Path 'MATERIAL', line 2, position 25.
